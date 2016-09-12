@@ -64,7 +64,7 @@ https://github.com/IDMNYU/DM-GY6143-InteractionDesign-FA16-DuBois
 For this class, there will be weekly homework, a midterm critique, and a final project that you will present to the class.  The grading breakdown is as follows:
 
 • Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
-• Everyone needs to complete three reviews, presented in class and published online on the day it is due (40%).
+• Everyone needs to complete four reviews, presented in class and published online on the day it is due (40%).
 • Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
 • Everyone needs to create a final project.  This project can be a client-centered prototype, a service design project, a personal project, or an HCI case study (25%).
 
@@ -76,9 +76,9 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and do an interface Case Study... find an example in your world of a good and a bad interface.
+**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.
 
-**Week 2 (9/19):**  Go through good and bad interfaces.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Assign Lidwell/Holden/Butler presentations (2 weeks).
+**Week 2 (9/19):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Assign Lidwell/Holden/Butler presentations (2 weeks).
 
 **Week 3 (9/26):**  EAT stuff.  Field trip to NYU-X (TBD).
 
