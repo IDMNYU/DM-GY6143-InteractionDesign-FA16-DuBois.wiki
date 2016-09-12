@@ -6,7 +6,7 @@
 
 *NYU Steinhardt School of Culture, Education, and Human Development: Music Technology*
 
-*NYU Tisch School of the Arts: Interactive Telecommunications*
+*NYU Tisch School of the Arts: Interactive Telecommunications Program*
 
 **Fall, 2016 – DM-GY 6143**
 
