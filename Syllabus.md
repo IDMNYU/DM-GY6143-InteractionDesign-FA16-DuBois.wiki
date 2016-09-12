@@ -29,8 +29,9 @@ Hi there.  Interaction Design (IxD) is the practice and craft of creating physic
 **Course Objectives**
 
 Students in this course will:
-* Understand the basics of Interaction Design as understood in academic research and industry.
+* Understand the principles of Interaction Design as understood in academic research and industry.
 * Learn best practices for design clear, cogent interactive experiences within an event-driven software framework.
+* Learn best practices for client discovery and user testing.
 * Experiment with different modalities for acquiring user input and providing user feedback.
 * Propose and develop a complete experience as a final project.
 
@@ -44,26 +45,22 @@ In addition, we’ll be looking at other creative coding environments, notably P
 
 **Texts / Resources**
 
-There is no required textbook for this class, but two excellent ones around Creative Coding are:
+The Design of Everyday things, by Donald Norman.  ISBN: 9780465050659.
 
-Getting Started with p5.js, by Lauren McCarthy, Casey Reas, and Ben Fry.  https://p5js.org/books/
-
-Processing: A Programming Handbook for Visual Designers and Artists, by Casey Reas and Ben Fry.  ISBN: 0262182629.
-
-Nature of Code, by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
+Designing Interactions, by Bill Moggridge.  ISBN: 0262134748.
 
 Code that we create in class (as well as this syllabus) will be published on the class GitHub:
 
-https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA16-DuBois
+https://github.com/IDMNYU/DM-GY6143-InteractionDesign-FA16-DuBois
 
 **Assignments and Grades**
 
-For this class, there will be weekly homework, a midterm programming exam, and a final project that you will present to the class.  The grading breakdown is as follows:
+For this class, there will be weekly homework, a midterm critique, and a final project that you will present to the class.  The grading breakdown is as follows:
 
 • Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
 • Everyone needs to complete weekly homework, presented in class and published online on the day it is due (40%).
-• Everyone needs to complete a midterm take-home coding examination (10%).
-• Everyone needs to create a final project.  This project can be an interactive tool, a data visualization exercise, a performance project, or anything else I approve that shows off your creative skills within a software environment you create (25%).
+• Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
+• Everyone needs to create a final project.  This project can be a client-centered prototype, a personal project, or an HCI case study (25%).
 
 **Students With Disabilities**
 
