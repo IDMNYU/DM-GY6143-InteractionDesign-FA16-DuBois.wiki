@@ -3,6 +3,8 @@
 **Interaction Design Studio**
 
 **NYU Tandon School of Engineering: Integrated Digital Media**
+**NYU Steinhardt School of Culture, Education, and Human Development: Music Technology**
+**NYU Tisch School of the Arts: Interactive Telecommunications**
 
 **Fall, 2016 – DM-GY 6143**
 
