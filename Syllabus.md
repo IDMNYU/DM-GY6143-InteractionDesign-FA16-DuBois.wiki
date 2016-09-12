@@ -60,7 +60,7 @@ For this class, there will be weekly homework, a midterm critique, and a final p
 • Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
 • Everyone needs to complete weekly homework, presented in class and published online on the day it is due (40%).
 • Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
-• Everyone needs to create a final project.  This project can be a client-centered prototype, a personal project, or an HCI case study (25%).
+• Everyone needs to create a final project.  This project can be a client-centered prototype, a service design project, a personal project, or an HCI case study (25%).
 
 **Students With Disabilities**
 
@@ -70,35 +70,37 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/7):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
 
-**Week 2 (9/12, 9/14):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
+Watch Objectified (https://www.youtube.com/watch?v=HXSS6IyDQpU)
 
-**Week 3 (9/19, 9/21):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
 
-**Week 4 (9/26, 9/28):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
+**Week 1 (9/12):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
 
-**Week 5 (10/3, 10/5):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
+**Week 2 (9/19):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
 
-**Week 6 (10/12):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
+**Week 3 (9/26):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
 
-**Week 7 (10/17, 10/19):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
+**Week 4 (10/3):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
 
-**Week 8 (10/24, 10/26):** Image processing.  Midterm due.
+**Week 5 (10/12):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
 
-**Week 9 (10/31, 11/2):** Computer vision.
+**Week 6 (10/17):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
 
-**Week 10 (11/7, 11/9):** Video access and non-linear narrative.  Decision trees.
+**Week 7 (10/24):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
 
-**Week 11 (11/14, 11/16):** Event handling.  Physics simulations and OpenGL.
+**Week 8 (10/31):** Image processing.  Midterm due.
 
-**Week 12 (11/21):** Complex data structures.  Web calls and APIs, and full-stack development.
+**Week 9 (11/7):** Computer vision.
 
-**Week 13 (11/28, 11/30):** Databases.  Interactive visualization.
+**Week 10 (11/14):** Video access and non-linear narrative.  Decision trees.
 
-**Week 14 (12/5, 12/7):** Network communication.  Collaborative systems.
+**Week 11 (11/21):** Event handling.  Physics simulations and OpenGL.
 
-**Week 15 (TUESDAY -- 12/13, 12/14):** Final Project Meetings, general debugging, a guest speaker.
+**Week 12 (11/28):** Complex data structures.  Web calls and APIs, and full-stack development.
+
+**Week 13 (12/5):** Databases.  Interactive visualization.
+
+**Week 14 (TUESDAY -- 12/13):** Network communication.  Collaborative systems.
 
 **Final (12/20):** Final Project Presentations.
 
