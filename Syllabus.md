@@ -64,7 +64,7 @@ https://github.com/IDMNYU/DM-GY6143-InteractionDesign-FA16-DuBois
 For this class, there will be weekly homework, a midterm critique, and a final project that you will present to the class.  The grading breakdown is as follows:
 
 * Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
-* Everyone needs to complete four reviews, presented in class and published online on the day it is due (40%).
+* Everyone needs to complete four reviews and four prototypes, presented in class and published online on the day it is due (40%).
 * Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
 * Everyone needs to create a final project.  This project can be a client-centered prototype, a service design project, a personal project, or an HCI case study (25%).
 
@@ -82,23 +82,23 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 3 (9/26):**  EAT stuff.  Field trip to NYU-X (TBD).
 
-**Week 4 (10/3):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.
+**Week 4 (10/3):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.  Do prototype #1 (instruments).
 
-**Week 5 (10/12):** Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.
+**Week 5 (10/12):** Review instruments prototypes.  Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.  Do prototype #2 (clocks).
 
-**Week 6 (10/17):** Metaphors and conceptual models.  HW: Read Moggridge 4-6.
+**Week 6 (10/17):** Review clocks prototypes.  Metaphors and conceptual models.  HW: Read Moggridge 4-6.  Do prototype #3 (story).
 
-**Week 7 (10/24):** Emotion, affect, and design rationales.  HW: Midterm prototypes.
+**Week 7 (10/24):** Review story prototypes. Emotion, affect, and design rationales.  HW: Midterm prototypes.
 
 **Week 8 (10/31):** Midterm presentations.  HW: CHI reviews (2 weeks).
 
-**Week 9 (11/7):** Auditory, motor, and tactile processing.
+**Week 9 (11/7):** Auditory, motor, and tactile processing.  Do prototype #4 (gesture - 2 weeks).
 
-**Week 10 (11/14):** Present CHI reviews.  Decision trees.  HW: Read Kelly, Winner, Crawford.  Critical design review (2 weeks).
+**Week 10 (11/14):** Present CHI reviews.  Machine learning, computer vision, and gesture.  HW: Read Kelly, Winner, Crawford.  Critical design review (2 weeks).
 
-**Week 11 (11/21):** Critical design 1.  Computer vision.  HW: Read Brightman.
+**Week 11 (11/21):** Present gesture prototypes.  Critical design 1.  Computer vision.  HW: Read Brightman.
 
-**Week 12 (11/28):** Critical design 2.  Universal design.  Guest speaker.
+**Week 12 (11/28):** Present CD reviews.  Critical design 2.  Universal design.  Guest speaker.
 
 **Week 13 (12/5):** Collaborative systems.
 
