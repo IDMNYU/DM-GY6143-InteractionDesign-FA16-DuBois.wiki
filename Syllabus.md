@@ -49,9 +49,9 @@ In addition, we’ll be looking at other creative coding environments, notably P
 
 **Texts / Resources**
 
-The Design of Everyday things, by Donald Norman.  ISBN: 9780465050659.
+_The Design of Everyday things_, by Donald Norman.  ISBN: 9780465050659.
 
-Designing Interactions, by Bill Moggridge.  ISBN: 0262134748.
+_Designing Interactions_, by Bill Moggridge.  ISBN: 0262134748.
 
 Code that we create in class (as well as this syllabus) will be published on the class GitHub:
 
