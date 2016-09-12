@@ -76,9 +76,9 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html).  Find an example in your world of a good and a bad interface.
+**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Lidwell/Holden/Butler lightning project.
 
-**Week 2 (9/19):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
+**Week 2 (9/19):** HW: Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and do an interface Case Study... find an example in your world of a good and a bad interface.
 
 **Week 3 (9/26):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
 
