@@ -53,6 +53,8 @@ _The Design of Everyday things_, by Donald Norman.  ISBN: 9780465050659.
 
 _Designing Interactions_, by Bill Moggridge.  ISBN: 0262134748.
 
+_Universal principles of design : 125 ways to enhance usability, influence perception, increase appeal, make better design decisions, and teach through design_, by William Lidwell, Kritina Holden, and Jill Butler.  ISBN: 9781592535873.
+
 Code that we create in class (as well as this syllabus) will be published on the class GitHub:
 
 https://github.com/IDMNYU/DM-GY6143-InteractionDesign-FA16-DuBois
@@ -74,11 +76,7 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-
-Watch Objectified (https://www.youtube.com/watch?v=HXSS6IyDQpU)
-
-
-**Week 1 (9/12):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
+**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html).  Find an example in your world of a good and a bad interface.
 
 **Week 2 (9/19):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
 
