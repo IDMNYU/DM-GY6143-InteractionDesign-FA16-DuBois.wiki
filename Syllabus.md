@@ -64,7 +64,7 @@ https://github.com/IDMNYU/DM-GY6143-InteractionDesign-FA16-DuBois
 For this class, there will be weekly homework, a midterm critique, and a final project that you will present to the class.  The grading breakdown is as follows:
 
 • Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
-• Everyone needs to complete weekly homework, presented in class and published online on the day it is due (40%).
+• Everyone needs to complete three reviews, presented in class and published online on the day it is due (40%).
 • Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
 • Everyone needs to create a final project.  This project can be a client-centered prototype, a service design project, a personal project, or an HCI case study (25%).
 
@@ -76,33 +76,33 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Lidwell/Holden/Butler lightning project.
+**Week 1 (9/12):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and do an interface Case Study... find an example in your world of a good and a bad interface.
 
-**Week 2 (9/19):** HW: Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and do an interface Case Study... find an example in your world of a good and a bad interface.
+**Week 2 (9/19):**  Go through good and bad interfaces.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Assign Lidwell/Holden/Butler presentations (2 weeks).
 
-**Week 3 (9/26):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
+**Week 3 (9/26):**  EAT stuff.  Field trip to NYU-X (TBD).
 
-**Week 4 (10/3):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
+**Week 4 (10/3):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.
 
-**Week 5 (10/12):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
+**Week 5 (10/12):** Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.
 
-**Week 6 (10/17):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
+**Week 6 (10/17):** Metaphors and conceptual models.  HW: Read Moggridge 4-6.
 
-**Week 7 (10/24):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
+**Week 7 (10/24):** Emotion, affect, and design rationales.  HW: Midterm prototypes.
 
-**Week 8 (10/31):** Image processing.  Midterm due.
+**Week 8 (10/31):** Midterm presentations.  HW: CHI reviews (2 weeks).
 
-**Week 9 (11/7):** Computer vision.
+**Week 9 (11/7):** Auditory, motor, and tactile processing.
 
-**Week 10 (11/14):** Video access and non-linear narrative.  Decision trees.
+**Week 10 (11/14):** Present CHI reviews.  Decision trees.  HW: Read Kelly, Winner, Crawford.  Critical design review (2 weeks).
 
-**Week 11 (11/21):** Event handling.  Physics simulations and OpenGL.
+**Week 11 (11/21):** Critical design 1.  Computer vision.  HW: Read Brightman.
 
-**Week 12 (11/28):** Complex data structures.  Web calls and APIs, and full-stack development.
+**Week 12 (11/28):** Critical design 2.  Universal design.  Guest speaker.
 
-**Week 13 (12/5):** Databases.  Interactive visualization.
+**Week 13 (12/5):** Collaborative systems.
 
-**Week 14 (TUESDAY -- 12/13):** Network communication.  Collaborative systems.
+**Week 14 (TUESDAY -- 12/13):** Debugging day.
 
 **Final (12/20):** Final Project Presentations.
 
