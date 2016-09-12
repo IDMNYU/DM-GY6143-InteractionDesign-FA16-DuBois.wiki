@@ -14,3 +14,5 @@ Software resources:
 [Cinder](http://libcinder.org)
 
 [OpenFrameworks](http://openframeworks.cc)
+
+[Arduino](https://www.arduino.cc)
