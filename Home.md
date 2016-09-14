@@ -4,7 +4,7 @@ Take a look at the [[Syllabus]].
 
 _Assignments_:
 
-*[[Review 1]]*: Due 9/19
+**[[Review 1]]**: Due 9/19
 
 _Software resources_:
 
