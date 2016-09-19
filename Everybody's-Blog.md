@@ -10,6 +10,8 @@ List of links to blogs:
 
 [Ishaan Chaudhary](http://ishaanchaudhary.com/category/itp-fall-2016/interaction-design-studio/)
 
+[Jamal Combs](http://jmcitp.tumblr.com/)
+
 [KC Lathrop](http://kclathrop.com/category/ixd-studio/)
 
 [Kathleen Chao](https://medium.com/@kathleenchao/)
@@ -23,4 +25,3 @@ List of links to blogs:
 [Niyanth Polisetty](https://medium.com/@nkp270/)
 
 [Yue Hu](anyemelody.com)
-
