@@ -2,6 +2,8 @@ Welcome to the wiki for the Interaction Design Studio!
 
 Take a look at the [[Syllabus]].
 
+[[Everybody's Blog]].
+
 _Assignments_:
 
 **[[Review 1]]**: Due 9/19
