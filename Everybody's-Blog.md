@@ -14,6 +14,8 @@ List of links to blogs:
 
 [Lillian Warner](http://ljw269.tumblr.com)
 
+[Lindsey Johnson](http://www.itp.lindseyfrances.com/category/itp/interaction-design-studio/)o
+
 [Mingyu Sun](http://mingyusun.com/interaction-design/)
 
 [Yue Hu](anyemelody.com)
