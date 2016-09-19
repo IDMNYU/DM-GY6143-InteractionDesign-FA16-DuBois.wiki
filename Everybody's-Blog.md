@@ -20,5 +20,7 @@ List of links to blogs:
 
 [Mingyu Sun](http://mingyusun.com/interaction-design/)
 
+[Niyanth Polisetty](https://medium.com/@nkp270/)
+
 [Yue Hu](anyemelody.com)
 
