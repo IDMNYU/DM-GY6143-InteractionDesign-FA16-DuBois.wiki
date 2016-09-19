@@ -6,6 +6,8 @@ List of links to blogs:
 
 [Gabriella Cammarata](https://medium.com/@gcc317)
 
+[Ishaan Chaudhary](http://ishaanchaudhary.com/category/itp-fall-2016/interaction-design-studio/)
+
 [KC Lathrop](http://kclathrop.com/category/ixd-studio/)
 
 [Kathleen Chao](https://medium.com/@kathleenchao/interaction-design-review-on-bluetooth-speakers-a11f06c79304#.98ay7f2ug)
@@ -15,4 +17,3 @@ List of links to blogs:
 [Mingyu Sun](http://mingyusun.com/interaction-design/)
 
 [Yue Hu](anyemelody.com)
-
