@@ -1,5 +1,7 @@
 List of links to blogs:
 
+[Drumil Mahajan](https://medium.com/@dm3804/)
+
 [Dominic Barrett](http://www.dominicbarrett.com/itpblog/?cat=interaction_design_studio)
 
 [Duncan MacConnell](https://medium.com/@duncanmacconnell)
@@ -10,7 +12,7 @@ List of links to blogs:
 
 [KC Lathrop](http://kclathrop.com/category/ixd-studio/)
 
-[Kathleen Chao](https://medium.com/@kathleenchao/interaction-design-review-on-bluetooth-speakers-a11f06c79304#.98ay7f2ug)
+[Kathleen Chao](https://medium.com/@kathleenchao/)
 
 [Lillian Warner](http://ljw269.tumblr.com)
 
@@ -19,3 +21,4 @@ List of links to blogs:
 [Mingyu Sun](http://mingyusun.com/interaction-design/)
 
 [Yue Hu](anyemelody.com)
+
