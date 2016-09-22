@@ -4,9 +4,13 @@ Take a look at the [[Syllabus]].
 
 [[Everybody's Blog]].
 
+[[Luke's Crazy Notes]].
+
 _Assignments_:
 
 **[[Review 1]]**: Due 9/19
+
+**[[Review 2]]**: Due 10/2
 
 _Software resources_:
 
