@@ -1,7 +1,9 @@
 interaction: a cyclic process in which two actors alternately listen, think, and speak.
 
 dancing with someone -> interaction
+
 group dancing to music -> participation
+
 dancing alone to music -> reaction
 
 hci - human - computer interaction
