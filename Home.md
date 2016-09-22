@@ -4,7 +4,7 @@ Take a look at the [[Syllabus]].
 
 [[Everybody's Blog]].
 
-[[Luke's Crazy Notes]].
+[[Luke's Crazy Notes from Class 2]].
 
 _Assignments_:
 
