@@ -50,20 +50,25 @@ mental models
 * thermostat example: will a room heat or cool faster if the thermostat is turned all the way to the maximum setting?
     * people construct their own theories: timer (thermostat controls proportion of time), valve (thermostat controls how much heat)
     * both are wrong (thermostat is a switch... no hint given to actual model)
+
 mapping
 * relationship between controls and their effects
 * take advantage of physical analogies and cultural standards to make the interface natural (http://www.baddesigns.com)
+
 cognitive constraints:
 * physical - legos: there's only one way to correctly assemble small lego units
 * semantic - when assembling, we know to put the head on top, not the other way around
 * cultural - red/white/blue lights go in the right order
 * logical - the assembly implies an order
+
 forcing function:
 * interlocks - prevent accidental use of a device (force operations to happen in proper sequence)
 * lockins - keep operation active preventing someone from stopping it (are you sure you want to quit?)
 * lockouts - prevents an event from occurring
+
 interface metaphors
 * exploits knowledge that users have of other domains: desktop metaphor for computer
+
 cognitive dimensions
 * abstraction gradient 
     * what are the minimum and maximum levels of abstraction exposed by the notation? can details be encapsulated?
@@ -110,8 +115,10 @@ cognitive dimensions
 cognitive walkthrough
 * how easy is it for users to walk through the system and accomplish tasks?
 * task analysis: how many steps to do something?
+
 product development lifecycle:
 * contextual inquiry: observe as early as possible how people use the interface.
+
 seven stages of action:
 * forming the goal
 * forming the intention
@@ -120,13 +127,16 @@ seven stages of action:
 * perceiving the state of the world
 * interpreting the state of the world
 * evaluating the outcome
+
 gulf of execution: gap between what you want and what you can obviously do.
 * how well does the system allow someone to do their intended actions directly?
 * do the affordances provided by the system match the actions intended by the person?
 * bad if not clear what actions need to be done
+
 gulf of evaluation: gap between the action made and telling whether it worked
 * how well does the system provide a visible state that can be perceived that is interpretable?
 * how much effort must the user exert to interpret the state of the system?
+
 designing for error
 * understand cause of error and design to minimize those causes
 * make it possible to reverse actions, or make it hard to do what cannot be reversed
