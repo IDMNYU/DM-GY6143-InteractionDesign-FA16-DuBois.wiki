@@ -7,25 +7,28 @@ dancing alone to music -> reaction
 hci - human - computer interaction
 
 design
-	• user-centered design: needs of the end user are given attention at each stage of the design process.
-		• visibility: users should be able to, at a glance, figure out what they can and cannot do with the interface
-		• accessibility: users need to be able to navigate quickly and easily through the interface
-		• legibility: everything should be easy to read
-		• language: language should be chosen based on the audience
-	• audience / purpose / context of the application
-	• heuristic evaluation: examine interface and judge its compliance with recognized principles of usability
-		jakob neilson:
-			• simple and natural design (minimalist)
-			• speak the user's language
-			• minimize user's memory load (recognition rather than recall)
-			• consistency
-			• feedback (system status visible)
-			• clearly marked exits (user control and freedom)
-			• shortcuts (flexibility and ease of use)
-			• good error messages
-			• prevent errors
-			• help and documentation
-	• iterative design: design / test / analyze / repeat
+* user-centered design: needs of the end user are given attention at each stage of the design process.
+* visibility: users should be able to, at a glance, figure out what they can and cannot do with the interface
+* accessibility: users need to be able to navigate quickly and easily through the interface
+* legibility: everything should be easy to read
+* language: language should be chosen based on the audience
+* audience / purpose / context of the application
+* heuristic evaluation: examine interface and judge its compliance with recognized principles of usability
+
+jakob neilson:
+* simple and natural design (minimalist)
+* speak the user's language
+* minimize user's memory load (recognition rather than recall)
+* consistency
+* feedback (system status visible)
+* clearly marked exits (user control and freedom)
+* shortcuts (flexibility and ease of use)
+* good error messages
+* prevent errors
+* help and documentation
+
+four stages of iterative design: design / test / analyze / repeat
+
 usability
 	• ease of using a tool: elegance and clarity with the interaction.
 		• learnability - how easy is it to figure out?
