@@ -31,11 +31,11 @@ four stages of iterative design: design / test / analyze / repeat
 
 usability
 * ease of using a tool: elegance and clarity with the interaction.
-** learnability - how easy is it to figure out?
-** efficiency - once you figure it out, can you do things with it quickly?
-** memorability - once you leave it, can you come back and use it again without 'relearning'?
-** errors - if the user makes a mistake, are they screwed?
-** satisfaction - how pleasant is it to use?
+* * learnability - how easy is it to figure out?
+* * efficiency - once you figure it out, can you do things with it quickly?
+* * memorability - once you leave it, can you come back and use it again without 'relearning'?
+* * errors - if the user makes a mistake, are they screwed?
+* * satisfaction - how pleasant is it to use?
 
 affordances
 	• the quality of an object or environment that allows an individual to perform an action (james j. gibson)
