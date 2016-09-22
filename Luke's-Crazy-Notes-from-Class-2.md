@@ -102,12 +102,12 @@ cognitive dimensions
 * visibility
     * how readily can required parts of the notation be identified, accessed and made visible?
 * design manoeuvres
-    * A design manoeuvre is a change in the notation design to alter its position within a particular dimension. This usually results in a trade-off between dimensions. Increasing the usability of the notation in one dimension typically reduces its usability in another dimension. This reflects an assumption in the framework that there is no perfect interface and that trade-offs are a fundamental part of usability design.
-    * An example of a design manoeuvre is reducing the viscosity of a notation by adding abstraction mechanisms. Stylesheets are an example of a notation where this trade-off is made.
+    * a design manoeuvre is a change in the notation design to alter its position within a particular dimension. this usually results in a trade-off between dimensions. increasing the usability of the notation in one dimension typically reduces its usability in another dimension. this reflects an assumption in the framework that there is no perfect interface and that trade-offs are a fundamental part of usability design.
+    * an example of a design manoeuvre is reducing the viscosity of a notation by adding abstraction mechanisms. stylesheets are an example of a notation where this trade-off is made in web design.
 
 cognitive walkthrough
-* how easy is it for users to walk through the system and accomplish tasks
-* task analysis: how many steps to do something
+* how easy is it for users to walk through the system and accomplish tasks?
+* task analysis: how many steps to do something?
 product development lifecycle:
 * contextual inquiry: observe as early as possible how people use the interface.
 seven stages of action:
@@ -119,12 +119,12 @@ seven stages of action:
 * interpreting the state of the world
 * evaluating the outcome
 gulf of execution: gap between what you want and what you can obviously do.
-* how well does the system allow someone to do their intended actions directly
-* do the affordances provided by the system match the actions intended by the person
+* how well does the system allow someone to do their intended actions directly?
+* do the affordances provided by the system match the actions intended by the person?
 * bad if not clear what actions need to be done
 gulf of evaluation: gap between the action made and telling whether it worked
-* how well does the system provide a visible state that can be perceived that is interpretable
-* how much effort must the user exert to interpret the state of the system
+* how well does the system provide a visible state that can be perceived that is interpretable?
+* how much effort must the user exert to interpret the state of the system?
 designing for error
 * understand cause of error and design to minimize those causes
 * make it possible to reverse actions, or make it hard to do what cannot be reversed
